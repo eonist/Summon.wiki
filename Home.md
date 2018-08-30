@@ -11,4 +11,3 @@ Welcome to the summon wiki!
 - https://www.linkedin.com/learning/apple-watchos-4-app-development-essential-training
 - https://www.linkedin.com/learning/watchos-app-development-notifications/welcome
 - https://www.linkedin.com/learning/watchos-app-development-notifications/what-you-should-know
-- 
